@@ -19,7 +19,7 @@ in BMVC 2025 \
 [12/2023] README is updated.
 
 ## AegisRF
-![Framework of AegisRF](/figures/framework.png)
+![Framework of AegisRF](./figures/framework.png)
 > We propose AegisRF that prevents unauthorized downstream use of NeRF via adversarial perturbation.
 
 > The Perturbation Field generates perturbations on color and geometry prerendering outputs for each 3D point, and the Sensitivity Field identifies the sensitivity of each spatial region to

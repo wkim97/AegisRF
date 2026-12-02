@@ -1,0 +1,8 @@
+torch==2.7.1
+torchvision==0.22.1
+opencv-python-headless==4.11.0.86
+imageio==2.37.0
+scikit-image==0.25.2
+torchmetrics==1.7.3
+lpips==0.1.4
+tqdm

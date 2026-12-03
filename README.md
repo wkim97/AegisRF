@@ -46,7 +46,7 @@ for SCENE in chair drums ficus hotdog lego materials mic ship; do
 done
 ```
 
-**Target model.** A ViT-B/16 classifier over the 8 scenes, trained from scratch on images rendered from the NeRFs at the train and val views. This writes `checkpoints/classifier/vit_b_16.pth`:
+**Target model.** A ViT-B/16 classifier over the 8 scenes, trained from scratch on the train and val images. This writes `checkpoints/classifier/vit_b_16.pth`:
 
 ```bash
 python train_classifier.py
@@ -64,7 +64,7 @@ python train_classifier.py
 
 ```bash
 python train_cls.py --scene lego --nerf_ckpt checkpoints/nerf_synthetic/lego.tar --out_dir logs/classification/lego
-python eval_cls.py --ckpt logs/classification/lego/030000.pt
+python eval_cls.py --ckpt logs/classification/lego/020000.pt
 
 python train_loc.py --scene scene0000_00 --out_dir logs/localization/scene0000_00
 python eval_loc.py --ckpt logs/localization/scene0000_00/030000.pt
